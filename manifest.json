@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Shuffle Last Likes",
+    "description": "Shuffle a custom range (up to 300 tracks) from your Liked Songs with a visual limiter line.",
+    "preview": "preview.png",
+    "main": "likedLimitShuffle.js",
+    "readme": "README.md",
+    "authors": [
+      {
+        "name": "superangelo130-alt",
+        "url": "https://github.com/superangelo130-alt"
+      }
+    ]
+  }
+]
